@@ -1,0 +1,16 @@
+from collections import Counter
+
+list1 = [int(x) for x in open("input.txt").read().split()]
+
+count = Counter(list1)
+
+most_common = count.most_common(3)
+
+elements = [i[0] for i in most_common]
+
+total = 1
+
+for i in elements:
+    total *= i
+
+print(total)
