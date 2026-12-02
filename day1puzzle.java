@@ -24,7 +24,7 @@ public class day1puzzle {
  */
     public static void main(String[] args){
         try {
-            BufferedReader reader = new BufferedReader(new FileReader("/home/clencyc/Dev/Safaricom/learning-java/src/adventofcode/input.txt"));
+            BufferedReader reader = new BufferedReader(new FileReader("***input.txt"));
             String line;
             Map<Integer, Integer> freqMap = new HashMap<>();
             List<Integer> numbers = new ArrayList<>();
